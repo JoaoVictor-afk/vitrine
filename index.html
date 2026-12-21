@@ -36,6 +36,18 @@ footer { color:var(--muted); font-size:12px; text-align:center; margin-top:34px;
 @media (max-width:360px) { .list { grid-template-columns:1fr; } }
 </style>
 
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1247439694518694'); fbq('track', 'PageView');
+document.addEventListener('click', function (ev) {
+  var a = ev.target.closest('a'); if (!a) return;
+  if (a.classList.contains('buy')) fbq('track', 'ViewContent');
+  else if (a.classList.contains('btn')) fbq('track', 'Subscribe');
+});
+</script>
+
 </head>
 <body>
 <div class="wrap">
@@ -50,7 +62,7 @@ footer { color:var(--muted); font-size:12px; text-align:center; margin-top:34px;
   <a class="btn alt" href="https://whatsapp.com/channel/0029VbERMiRCRs1vo2zAUm3U" rel="noopener">Entrar no WhatsApp</a>
 </nav>
 
-<h2>Ofertas recentes <small>atualizado 21/12 às 14:16</small></h2>
+<h2>Ofertas recentes <small>atualizado 21/12 às 14:31</small></h2>
 
 <div class="list">
   
